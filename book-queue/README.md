@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (18)
+- [Read the public drafts](#read-the-public-drafts) (19)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -33,6 +33,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Prealgebra (AI Plus One)](https://github.com/nikbearbrown/prealgebra-ai-one) | [Track the signed balance](https://github.com/nikbearbrown/prealgebra-ai-one/blob/main/chapters/01-track-the-signed-balance.md) | Check signed balances, ratios, a reserve equation and a chart using one household puzzle. |
 | [College Algebra (AI Plus One)](https://github.com/nikbearbrown/college-algebra-ai-one) | [Functions as mappings](https://github.com/nikbearbrown/college-algebra-ai-one/blob/main/chapters/01-functions-as-mappings.md) | Fit piecewise demand, reject out-of-domain roots and defend a price under capacity limits. |
 | [Calculus (AI Plus One)](https://github.com/nikbearbrown/calculus-ai-one) | [Limits at a switch](https://github.com/nikbearbrown/calculus-ai-one/blob/main/chapters/01-limits-at-a-switch.md) | Use one switching tank to check limits, extrema, exact volume and numerical error. |
+| [Python Programming (AI Plus One)](https://github.com/nikbearbrown/python-programming-ai-one) | [Trace expressions and decisions](https://github.com/nikbearbrown/python-programming-ai-one/blob/main/chapters/01-trace-expressions-and-decisions.md) | Build and test a booking report using functions, CSV validation and independently checked outputs. |
 
 ## Popular books
 
@@ -167,7 +168,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Mobile App Development (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/31-mobile-app-development-with-swift/) |
 | Object-Oriented Design and Design Patterns (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/19-object-oriented-design-and-design-patterns/) |
 | Operating Systems (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/82-operating-systems/) |
-| Python Programming (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/24-python-programming-ai-one.md) · [python-programming](https://github.com/nikbearbrown/python-programming) |
+| Python Programming (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/python-programming-ai-one) · [Blueprint](editorial-blueprints/24-python-programming-ai-one.md) · [python-programming](https://github.com/nikbearbrown/python-programming) |
 | Software Engineering (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/83-software-engineering/) |
 | Software Quality Engineering (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/30-software-quality-engineering/) |
 | Software Testing (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/24-software-testing/) |
