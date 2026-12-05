@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (37)
+- [Read the public drafts](#read-the-public-drafts) (38)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -52,6 +52,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Business Ethics (AI Plus One)](https://github.com/nikbearbrown/business-ethics-ai-one) | [Facts, values and the decision](https://github.com/nikbearbrown/business-ethics-ai-one/blob/main/chapters/01-facts-values-and-decisions.md) | Defend a board decision and test whether its appeal process works for everyone. |
 | [Business Case Analysis (AI Plus One)](https://github.com/nikbearbrown/business-case-analysis-ai-one) | [Read for the decision](https://github.com/nikbearbrown/business-case-analysis-ai-one/blob/main/chapters/01-read-for-the-decision.md) | Compare fictional business options and revise when late evidence changes the result. |
 | [Verified Finance with Agents (AI Plus One)](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one) | [Write the request before running the model](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one/blob/main/chapters/01-bound-the-request.md) | Audit a fictional cash packet and detect a duplicate that leaves closing balances unchanged. |
+| [Creative Direction (AI Plus One)](https://github.com/nikbearbrown/creative-direction-ai-one) | [Write the brief that can say no](https://github.com/nikbearbrown/creative-direction-ai-one/blob/main/chapters/01-write-the-brief.md) | Choose among equal-fidelity visual concepts; revise or hold when production constraints change. |
 
 ## Popular books
 
@@ -274,7 +275,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | --- | --- | --- |
 | Agentic Filmmaking (AI Plus One) | Compare sources | [Public rough draft](https://github.com/nikbearbrown/agentic-filmmaking-ai-one) · [Screenplay-first rough draft](https://github.com/nikbearbrown/ai-filmmaking-ai-one) · [Blueprint](local-blueprints/65-agentic-filmmaking.md) · [agentic-filmmaking-book](https://github.com/nikbearbrown/agentic-filmmaking-book) · [ai-filmmaking](https://github.com/nikbearbrown/ai-filmmaking) |
 | Building Virtual Environments (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/building-virtual-environments-ai-one) · [Blueprint](syllabus-track/blueprints/08-building-virtual-environments/) · [csye-7270-building-virtual-environments](https://github.com/nikbearbrown/csye-7270-building-virtual-environments) |
-| Creative Direction (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/68-creative-direction-ai-one.md) · [agentic-creative-direction](https://github.com/nikbearbrown/agentic-creative-direction) |
+| Creative Direction (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/creative-direction-ai-one) · [Blueprint](editorial-blueprints/68-creative-direction-ai-one.md) · [agentic-creative-direction](https://github.com/nikbearbrown/agentic-creative-direction) |
 | Game AI (AI Plus One) | Compare sources | [Blueprint](local-blueprints/13-game-ai/) · [game-ai](https://github.com/nikbearbrown/game-ai) · Local material (no GitHub copy linked) |
 | Game Reinforcement Learning (AI Plus One) | On hold | [Blueprint](local-blueprints/14-game-reinforcement-learning/) · Local material (no GitHub copy linked) |
 | Generative AI for Game Development (AI Plus One) | Compare sources | [Blueprint](local-blueprints/64-generative-ai-for-game-development/) · Local material (no GitHub copy linked) |
