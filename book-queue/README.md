@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (38)
+- [Read the public drafts](#read-the-public-drafts) (39)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -53,6 +53,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Business Case Analysis (AI Plus One)](https://github.com/nikbearbrown/business-case-analysis-ai-one) | [Read for the decision](https://github.com/nikbearbrown/business-case-analysis-ai-one/blob/main/chapters/01-read-for-the-decision.md) | Compare fictional business options and revise when late evidence changes the result. |
 | [Verified Finance with Agents (AI Plus One)](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one) | [Write the request before running the model](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one/blob/main/chapters/01-bound-the-request.md) | Audit a fictional cash packet and detect a duplicate that leaves closing balances unchanged. |
 | [Creative Direction (AI Plus One)](https://github.com/nikbearbrown/creative-direction-ai-one) | [Write the brief that can say no](https://github.com/nikbearbrown/creative-direction-ai-one/blob/main/chapters/01-write-the-brief.md) | Choose among equal-fidelity visual concepts; revise or hold when production constraints change. |
+| [Data Science Engineering (AI Plus One)](https://github.com/nikbearbrown/data-science-engineering-ai-one) | [Specify the decision](https://github.com/nikbearbrown/data-science-engineering-ai-one/blob/main/chapters/01-specify-the-decision.md) | Rebuild a held-out evaluation and decide whether the evidence supports deploying a model. |
 
 ## Popular books
 
@@ -206,7 +207,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Data Architecture and Governance (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/76-data-architecture-and-governance/) |
 | Data Architecture for Business Intelligence (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/27-data-architecture-for-business-intelligence/) |
 | Data Engineering for AI (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/02-data-engineering-for-ai/) |
-| Data Science Engineering (AI Plus One) | Compare sources | [Blueprint](syllabus-track/blueprints/10-data-science-engineering/) · [INFO_6105_Data_Science_Engineering_Methods](https://github.com/nikbearbrown/INFO_6105_Data_Science_Engineering_Methods) · [INFO_7390_Art_and_Science_of_Data](https://github.com/nikbearbrown/INFO_7390_Art_and_Science_of_Data) |
+| Data Science Engineering (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/data-science-engineering-ai-one) · [Blueprint](syllabus-track/blueprints/10-data-science-engineering/) · [INFO_6105_Data_Science_Engineering_Methods](https://github.com/nikbearbrown/INFO_6105_Data_Science_Engineering_Methods) · [INFO_7390_Art_and_Science_of_Data](https://github.com/nikbearbrown/INFO_7390_Art_and_Science_of_Data) |
 | Data Science Engineering with Python (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/59-data-science-engineering-with-python/) |
 | Database Design and Data Management (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/25-database-design-and-data-management/) |
 | Introductory Statistics (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/introductory-statistics-ai-one) · [Blueprint](editorial-blueprints/06-introductory-statistics-ai-one.md) · [math-statistics](https://github.com/nikbearbrown/math-statistics) |
