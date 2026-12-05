@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (41)
+- [Read the public drafts](#read-the-public-drafts) (42)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -56,6 +56,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Data Science Engineering (AI Plus One)](https://github.com/nikbearbrown/data-science-engineering-ai-one) | [Specify the decision](https://github.com/nikbearbrown/data-science-engineering-ai-one/blob/main/chapters/01-specify-the-decision.md) | Rebuild a held-out evaluation and decide whether the evidence supports deploying a model. |
 | [Research Methods in AI (AI Plus One)](https://github.com/nikbearbrown/research-methods-in-ai-one) | [Make a claim that can fail](https://github.com/nikbearbrown/research-methods-in-ai-one/blob/main/chapters/01-make-a-claim-that-can-fail.md) | Prespecify and reproduce a paired AI study, then use case evidence to challenge its explanation. |
 | [Learning Experience Design (AI Plus One)](https://github.com/nikbearbrown/learning-experience-design-ai-one) | [Find the barrier before designing the lesson](https://github.com/nikbearbrown/learning-experience-design-ai-one/blob/main/chapters/01-find-the-barrier.md) | Prototype equivalent response routes and distinguish supported work from unaided learning. |
+| [Managerial Economics (AI Plus One)](https://github.com/nikbearbrown/managerial-economics-ai-one) | [What a sellout does not tell you](https://github.com/nikbearbrown/managerial-economics-ai-one/blob/main/chapters/01-what-a-sellout-does-not-tell-you.md) | Reprice under alternate capacities and decide when an expansion option pays. |
 
 ## Popular books
 
@@ -164,7 +165,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Economics (AI Plus One) | On hold | [Blueprint](editorial-blueprints/104-economics-ai-one.md) · [economics](https://github.com/nikbearbrown/economics) |
 | Intellectual Property (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/84-intellectual-property-ai-one.md) · [mba-intellectual-property](https://github.com/nikbearbrown/mba-intellectual-property) |
 | Introduction to Intellectual Property (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/introduction-to-intellectual-property-ai-one) · [Blueprint](editorial-blueprints/18-introduction-to-intellectual-property-ai-one.md) · [mba-intellectual-property](https://github.com/nikbearbrown/mba-intellectual-property) |
-| Managerial Economics (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/83-managerial-economics-ai-one.md) · [mba-economics](https://github.com/nikbearbrown/mba-economics) |
+| Managerial Economics (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/managerial-economics-ai-one) · [Blueprint](editorial-blueprints/83-managerial-economics-ai-one.md) · [mba-economics](https://github.com/nikbearbrown/mba-economics) |
 | Managing Information Systems Development (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/53-managing-information-systems-development/) |
 | Operational Risk Engineering (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/32-operational-risk-engineering/) |
 | Principles of Economics (AI Plus One) | On hold | [Blueprint](editorial-blueprints/97-principles-of-economics-ai-one.md) · [mba-economics](https://github.com/nikbearbrown/mba-economics) · [principles-economics-bundle](https://github.com/nikbearbrown/principles-economics-bundle) |
