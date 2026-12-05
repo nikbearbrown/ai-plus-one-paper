@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (30)
+- [Read the public drafts](#read-the-public-drafts) (34)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -45,6 +45,10 @@ Start with a chapter or open the book for its full contents. These are working d
 | [AI-Assisted Software Engineering (AI Plus One)](https://github.com/nikbearbrown/ai-assisted-software-engineering-ai-one) | [Write the acceptance contract](https://github.com/nikbearbrown/ai-assisted-software-engineering-ai-one/blob/main/chapters/01-acceptance-contract.md) | Catch a silent regression with a handwritten oracle and reproducible tests. |
 | [Coding Agents and Local Project Workflows (AI Plus One)](https://github.com/nikbearbrown/coding-agents-and-local-project-workflows-ai-one) | [Set the workspace boundary](https://github.com/nikbearbrown/coding-agents-and-local-project-workflows-ai-one/blob/main/chapters/01-workspace-boundary.md) | Recover and replay an approved patch while preserving staged work. |
 | [AI Systems Validation (AI Plus One)](https://github.com/nikbearbrown/ai-systems-validation-ai-one) | [Define what cannot regress](https://github.com/nikbearbrown/ai-systems-validation-ai-one/blob/main/chapters/01-release-contract.md) | Compare two versions on locked cases and catch a critical regression. |
+| [AI for Teachers (AI Plus One)](https://github.com/nikbearbrown/ai-for-teachers-ai-one) | [Choose what students must learn unaided](https://github.com/nikbearbrown/ai-for-teachers-ai-one/blob/main/chapters/01-choose-what-students-must-learn-unaided.md) | Design one AI-supported activity and test independent transfer. |
+| [AI for Students (AI Plus One)](https://github.com/nikbearbrown/ai-for-students-ai-one) | [Translate the assignment into a plan](https://github.com/nikbearbrown/ai-for-students-ai-one/blob/main/chapters/01-translate-the-assignment-into-a-plan.md) | Build an evidence dossier that separates first attempts, source checking and revision. |
+| [NotebookLM (AI Plus One)](https://github.com/nikbearbrown/notebooklm-ai-one) | [Choose and document the collection](https://github.com/nikbearbrown/notebooklm-ai-one/blob/main/chapters/01-choose-and-document-the-collection.md) | Build a bounded source notebook and audit what its references actually establish. |
+| [Gemini Notebook for Education (AI Plus One)](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one) | [Average and outlier](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one/blob/main/chapters/01-average-and-outlier.md) | Test classroom notebook access and evidence on a fictional service-desk case. |
 
 ## Popular books
 
@@ -221,11 +225,11 @@ Full courses with substantial learning material, including AI Plus One textbooks
 
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
-| AI for Students (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/28-ai-for-students-ai-one.md) · [ai-for-students-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-students-a-practitioners-guide) |
-| AI for Teachers (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/27-ai-for-teachers-ai-one.md) · [ai-for-teachers-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-teachers-a-practitioners-guide) |
-| Gemini Notebook for Education (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/31-notebooklm-for-education-ai-one.md) · [Revised opening and plan](gemini-notebook-for-education.md) · [notebook-lm-for-education-a-practitioners-guide](https://github.com/nikbearbrown/notebook-lm-for-education-a-practitioners-guide) |
+| AI for Students (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/ai-for-students-ai-one) · [Blueprint](editorial-blueprints/28-ai-for-students-ai-one.md) · [ai-for-students-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-students-a-practitioners-guide) |
+| AI for Teachers (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/ai-for-teachers-ai-one) · [Blueprint](editorial-blueprints/27-ai-for-teachers-ai-one.md) · [ai-for-teachers-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-teachers-a-practitioners-guide) |
+| Gemini Notebook for Education (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one) · [Blueprint](editorial-blueprints/31-notebooklm-for-education-ai-one.md) · [Revised opening and plan](gemini-notebook-for-education.md) · [notebook-lm-for-education-a-practitioners-guide](https://github.com/nikbearbrown/notebook-lm-for-education-a-practitioners-guide) |
 | Learning Experience Design (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/76-learning-experience-design-ai-one.md) · [learning-experience-design-lxd](https://github.com/nikbearbrown/learning-experience-design-lxd) · [ai-for-learning-experience-design](https://github.com/nikbearbrown/ai-for-learning-experience-design) |
-| NotebookLM (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/30-notebooklm-ai-one.md) · [notebooklm-a-practitioners-guide](https://github.com/nikbearbrown/notebooklm-a-practitioners-guide) |
+| NotebookLM (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/notebooklm-ai-one) · [Blueprint](editorial-blueprints/30-notebooklm-ai-one.md) · [notebooklm-a-practitioners-guide](https://github.com/nikbearbrown/notebooklm-a-practitioners-guide) |
 
 ### Engineering, networks, and security
 
