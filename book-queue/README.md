@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (43)
+- [Read the public drafts](#read-the-public-drafts) (44)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -58,6 +58,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Learning Experience Design (AI Plus One)](https://github.com/nikbearbrown/learning-experience-design-ai-one) | [Find the barrier before designing the lesson](https://github.com/nikbearbrown/learning-experience-design-ai-one/blob/main/chapters/01-find-the-barrier.md) | Prototype equivalent response routes and distinguish supported work from unaided learning. |
 | [Managerial Economics (AI Plus One)](https://github.com/nikbearbrown/managerial-economics-ai-one) | [What a sellout does not tell you](https://github.com/nikbearbrown/managerial-economics-ai-one/blob/main/chapters/01-what-a-sellout-does-not-tell-you.md) | Reprice under alternate capacities and decide when an expansion option pays. |
 | [University Physics (AI Plus One)](https://github.com/nikbearbrown/university-physics-ai-one) | [Start with the model and the measurement](https://github.com/nikbearbrown/university-physics-ai-one/blob/main/chapters/01-model-and-measurement.md) | Derive and check calculus-based first-volume predictions in mechanics and waves. |
+| [Classical Mechanics (AI Plus One)](https://github.com/nikbearbrown/classical-mechanics-ai-one) | [Count the freedoms before writing equations](https://github.com/nikbearbrown/classical-mechanics-ai-one/blob/main/chapters/01-count-the-freedoms.md) | Derive constrained motion and distinguish a physical invariant from a numerical one. |
 
 ## Popular books
 
@@ -329,7 +330,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
 | Astronomy (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/91-astronomy-ai-one.md) · [physics-astronomy](https://github.com/nikbearbrown/physics-astronomy) |
-| Classical Mechanics (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/86-classical-mechanics-ai-one.md) · [physics-classical-mechanics](https://github.com/nikbearbrown/physics-classical-mechanics) |
+| Classical Mechanics (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/classical-mechanics-ai-one) · [Blueprint](editorial-blueprints/86-classical-mechanics-ai-one.md) · [physics-classical-mechanics](https://github.com/nikbearbrown/physics-classical-mechanics) |
 | College Physics: Mechanics and Waves (AI Plus One) | On hold | [Blueprint](editorial-blueprints/122-college-physics-mechanics-and-waves-ai-one.md) · [physics-vol-1](https://github.com/Medhavy/physics-vol-1) |
 | Designing and Prototyping Optical Systems (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/60-designing-and-prototyping-optical-systems/) |
 | Electromagnetism (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/87-electromagnetism-ai-one.md) · [physics-electromagnetism](https://github.com/nikbearbrown/physics-electromagnetism) |
