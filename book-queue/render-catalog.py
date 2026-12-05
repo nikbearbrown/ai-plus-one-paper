@@ -173,6 +173,15 @@ def verified_draft_links(queue, blueprints):
         for key, row in blueprints.items()
         if not row["canonical book queue row"] and row["draft route"] != "workshop-reference"
     })
+    # Two confirmed filmmaking tracks share the original intake row but have
+    # different prerequisites, manuscripts, and public reading destinations.
+    companion_tracks = {
+        "queue:65:screenplay": ("queue:65", "AI Filmmaking: From Screenplay to Screen (AI Plus One)", "ai-filmmaking-ai-one"),
+    }
+    for companion_id, (parent, title, slug) in companion_tracks.items():
+        assert parent in targets and parent in allowed
+        allowed[companion_id] = title
+        targets[companion_id] = {"title": title, "destination_slug": slug}
     labels = {"excerpt": "Public draft excerpt", "compact": "Public compact rough draft", "manuscript": "Public rough draft"}
     links, used_slugs, reading_rows = {}, set(), []
     for key, row in drafts.items():
@@ -242,6 +251,8 @@ def catalog():
             links.extend(blueprint_link(b, "Course reference") for b in mapped.get(key, [])
                          if b["draft route"] == "workshop-reference")
             links.extend(["[AI Readiness skill](https://github.com/nikbearbrown/ai-readiness)"] if key == "75" else repo_links(q["Primary source(s)"]))
+            if key == "65" and "queue:65:screenplay" in draft_links:
+                links.insert(0, "[Screenplay-first rough draft](https://github.com/nikbearbrown/ai-filmmaking-ai-one)")
             if f"queue:{key}" in draft_links:
                 links.insert(0, draft_links[f"queue:{key}"])
             assert links, key

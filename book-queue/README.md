@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (19)
+- [Read the public drafts](#read-the-public-drafts) (30)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -34,6 +34,17 @@ Start with a chapter or open the book for its full contents. These are working d
 | [College Algebra (AI Plus One)](https://github.com/nikbearbrown/college-algebra-ai-one) | [Functions as mappings](https://github.com/nikbearbrown/college-algebra-ai-one/blob/main/chapters/01-functions-as-mappings.md) | Fit piecewise demand, reject out-of-domain roots and defend a price under capacity limits. |
 | [Calculus (AI Plus One)](https://github.com/nikbearbrown/calculus-ai-one) | [Limits at a switch](https://github.com/nikbearbrown/calculus-ai-one/blob/main/chapters/01-limits-at-a-switch.md) | Use one switching tank to check limits, extrema, exact volume and numerical error. |
 | [Python Programming (AI Plus One)](https://github.com/nikbearbrown/python-programming-ai-one) | [Trace expressions and decisions](https://github.com/nikbearbrown/python-programming-ai-one/blob/main/chapters/01-trace-expressions-and-decisions.md) | Build and test a booking report using functions, CSV validation and independently checked outputs. |
+| [Agentic Filmmaking (AI Plus One)](https://github.com/nikbearbrown/agentic-filmmaking-ai-one) | [How films tell stories](https://github.com/nikbearbrown/agentic-filmmaking-ai-one/blob/main/chapters/01-how-films-tell-stories.md) | Make and review a first six-shot scene with a paper-first workflow. |
+| [AI Filmmaking: From Screenplay to Screen (AI Plus One)](https://github.com/nikbearbrown/ai-filmmaking-ai-one) | [From script to shots](https://github.com/nikbearbrown/ai-filmmaking-ai-one/blob/main/chapters/01-from-script-to-shots.md) | Turn an existing screenplay scene into a shot plan and timed cut. |
+| [Social Media Marketing (AI Plus One)](https://github.com/nikbearbrown/social-media-marketing-ai-one) | [Choose the behavior](https://github.com/nikbearbrown/social-media-marketing-ai-one/blob/main/chapters/01-choose-the-behavior.md) | Plan a social campaign and judge bookings against actual attendance. |
+| [Social Media Marketing Platforms (AI Plus One)](https://github.com/nikbearbrown/social-media-marketing-platforms-ai-one) | [Change the route](https://github.com/nikbearbrown/social-media-marketing-platforms-ai-one/blob/main/chapters/01-change-the-route.md) | Keep an experiment and its attribution intelligible across a platform change. |
+| [Healthcare Marketing (AI Plus One)](https://github.com/nikbearbrown/healthcare-marketing-ai-one) | [Define the audience](https://github.com/nikbearbrown/healthcare-marketing-ai-one/blob/main/chapters/01-define-the-audience.md) | Audit a fictional messaging claim, delivery, and review disposition. |
+| [Causal Inference in Pharmaceutical Marketing (AI Plus One)](https://github.com/nikbearbrown/causal-inference-in-pharmaceutical-marketing-ai-one) | [Define the effect](https://github.com/nikbearbrown/causal-inference-in-pharmaceutical-marketing-ai-one/blob/main/chapters/01-define-the-effect.md) | Distinguish rollout effects from selection and bound missing outcomes. |
+| [Design of Agentic Systems (AI Plus One)](https://github.com/nikbearbrown/design-of-agentic-systems-ai-one) | [Bound the workflow](https://github.com/nikbearbrown/design-of-agentic-systems-ai-one/blob/main/chapters/01-bound-the-workflow.md) | Test approval, retries, and duplicate effects in an offline workflow. |
+| [Agentic Search and Graphs (AI Plus One)](https://github.com/nikbearbrown/agentic-search-and-graphs-ai-one) | [Evidence as state](https://github.com/nikbearbrown/agentic-search-and-graphs-ai-one/blob/main/chapters/01-evidence-state.md) | Compare bounded search policies with stale observations and explicit stopping. |
+| [AI-Assisted Software Engineering (AI Plus One)](https://github.com/nikbearbrown/ai-assisted-software-engineering-ai-one) | [Write the acceptance contract](https://github.com/nikbearbrown/ai-assisted-software-engineering-ai-one/blob/main/chapters/01-acceptance-contract.md) | Catch a silent regression with a handwritten oracle and reproducible tests. |
+| [Coding Agents and Local Project Workflows (AI Plus One)](https://github.com/nikbearbrown/coding-agents-and-local-project-workflows-ai-one) | [Set the workspace boundary](https://github.com/nikbearbrown/coding-agents-and-local-project-workflows-ai-one/blob/main/chapters/01-workspace-boundary.md) | Recover and replay an approved patch while preserving staged work. |
+| [AI Systems Validation (AI Plus One)](https://github.com/nikbearbrown/ai-systems-validation-ai-one) | [Define what cannot regress](https://github.com/nikbearbrown/ai-systems-validation-ai-one/blob/main/chapters/01-release-contract.md) | Compare two versions on locked cases and catch a critical regression. |
 
 ## Popular books
 
@@ -81,12 +92,12 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
 | Advanced Language Models (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/63-advanced-language-models/) |
-| Agentic Search and Graphs (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/58-agentic-search-and-graphs-ai-one.md) · [agents-as-graphs-book](https://github.com/nikbearbrown/agents-as-graphs-book) |
+| Agentic Search and Graphs (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/agentic-search-and-graphs-ai-one) · [Blueprint](editorial-blueprints/58-agentic-search-and-graphs-ai-one.md) · [agents-as-graphs-book](https://github.com/nikbearbrown/agents-as-graphs-book) |
 | AI Agent Infrastructure (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/71-ai-agent-infrastructure/) |
-| AI Systems Validation (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/61-ai-systems-validation-ai-one.md) · [validating-output-from-ai-systems](https://github.com/nikbearbrown/validating-output-from-ai-systems) |
+| AI Systems Validation (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/ai-systems-validation-ai-one) · [Blueprint](editorial-blueprints/61-ai-systems-validation-ai-one.md) · [validating-output-from-ai-systems](https://github.com/nikbearbrown/validating-output-from-ai-systems) |
 | Building AI Applications (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/66-building-ai-applications/) |
 | Deep Learning (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/78-deep-learning/) |
-| Design of Agentic Systems (AI Plus One) | Compare sources | [Blueprint](syllabus-track/blueprints/58-design-of-agentic-systems/) · [design-of-agentic-systems-with-case-studies](https://github.com/nikbearbrown/design-of-agentic-systems-with-case-studies) |
+| Design of Agentic Systems (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/design-of-agentic-systems-ai-one) · [Blueprint](syllabus-track/blueprints/58-design-of-agentic-systems/) · [design-of-agentic-systems-with-case-studies](https://github.com/nikbearbrown/design-of-agentic-systems-with-case-studies) |
 | Enterprise AI Architecture (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/65-enterprise-ai-architecture/) |
 | Foundations of Artificial Intelligence (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/17-foundations-of-artificial-intelligence/) |
 | Foundations of Trustworthy AI (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/56-foundations-of-trustworthy-ai/) |
@@ -152,11 +163,11 @@ Full courses with substantial learning material, including AI Plus One textbooks
 
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
-| AI-Assisted Software Engineering (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/59-ai-assisted-software-engineering-ai-one.md) · [ai-for-coding-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-coding-a-practitioners-guide) |
+| AI-Assisted Software Engineering (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/ai-assisted-software-engineering-ai-one) · [Blueprint](editorial-blueprints/59-ai-assisted-software-engineering-ai-one.md) · [ai-for-coding-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-coding-a-practitioners-guide) |
 | Algorithms (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/algorithms-ai-one) · [Blueprint](syllabus-track/blueprints/07-algorithms/) · [Coursera_INFO_6205_Algorithms](https://github.com/nikbearbrown/Coursera_INFO_6205_Algorithms) · [info-6205-algorithms](https://github.com/nikbearbrown/info-6205-algorithms) |
 | Application Engineering and Development (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/application-engineering-and-development-ai-one) · [Blueprint](syllabus-track/blueprints/09-application-engineering-and-development/) · [info-5100-application-engineering-and-development](https://github.com/nikbearbrown/info-5100-application-engineering-and-development) |
 | Application Modeling and Design (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/68-application-modeling-and-design/) |
-| Coding Agents and Local Project Workflows (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/60-coding-agents-and-local-project-workflows-ai-one.md) · [cli-agnostic-ai-tooling-for-local-project-workflows](https://github.com/nikbearbrown/cli-agnostic-ai-tooling-for-local-project-workflows) |
+| Coding Agents and Local Project Workflows (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/coding-agents-and-local-project-workflows-ai-one) · [Blueprint](editorial-blueprints/60-coding-agents-and-local-project-workflows-ai-one.md) · [cli-agnostic-ai-tooling-for-local-project-workflows](https://github.com/nikbearbrown/cli-agnostic-ai-tooling-for-local-project-workflows) |
 | Compilers (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/77-compilers/) |
 | Computer Systems (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/18-computer-systems/) |
 | Designing Scalable and Reliable Software Services (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/06-systems-design/) |
@@ -254,7 +265,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
-| Agentic Filmmaking (AI Plus One) | Compare sources | [Blueprint](local-blueprints/65-agentic-filmmaking.md) · [agentic-filmmaking-book](https://github.com/nikbearbrown/agentic-filmmaking-book) · [ai-filmmaking](https://github.com/nikbearbrown/ai-filmmaking) |
+| Agentic Filmmaking (AI Plus One) | Compare sources | [Public rough draft](https://github.com/nikbearbrown/agentic-filmmaking-ai-one) · [Screenplay-first rough draft](https://github.com/nikbearbrown/ai-filmmaking-ai-one) · [Blueprint](local-blueprints/65-agentic-filmmaking.md) · [agentic-filmmaking-book](https://github.com/nikbearbrown/agentic-filmmaking-book) · [ai-filmmaking](https://github.com/nikbearbrown/ai-filmmaking) |
 | Building Virtual Environments (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/building-virtual-environments-ai-one) · [Blueprint](syllabus-track/blueprints/08-building-virtual-environments/) · [csye-7270-building-virtual-environments](https://github.com/nikbearbrown/csye-7270-building-virtual-environments) |
 | Creative Direction (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/68-creative-direction-ai-one.md) · [agentic-creative-direction](https://github.com/nikbearbrown/agentic-creative-direction) |
 | Game AI (AI Plus One) | Compare sources | [Blueprint](local-blueprints/13-game-ai/) · [game-ai](https://github.com/nikbearbrown/game-ai) · Local material (no GitHub copy linked) |
@@ -277,12 +288,12 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | --- | --- | --- |
 | Branding and AI (AI Plus One) | Compare sources | [Blueprint](syllabus-track/blueprints/12-branding-and-ai/) · [branding-and-ai](https://github.com/nikbearbrown/branding-and-ai) |
 | Branding and Marketing (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/50-branding-and-marketing-ai-one.md) · [branding-and-ai](https://github.com/nikbearbrown/branding-and-ai) |
-| Causal Inference in Pharmaceutical Marketing (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/54-causal-inference-in-pharmaceutical-marketing-ai-one.md) · [pharma-rep-visit-data-as-an-untapped-causal-dataset](https://github.com/nikbearbrown/pharma-rep-visit-data-as-an-untapped-causal-dataset) |
+| Causal Inference in Pharmaceutical Marketing (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/causal-inference-in-pharmaceutical-marketing-ai-one) · [Blueprint](editorial-blueprints/54-causal-inference-in-pharmaceutical-marketing-ai-one.md) · [pharma-rep-visit-data-as-an-untapped-causal-dataset](https://github.com/nikbearbrown/pharma-rep-visit-data-as-an-untapped-causal-dataset) |
 | Computational Marketing (AI Plus One) | On hold | [Blueprint](editorial-blueprints/102-computational-marketing-ai-one.md) · [Computational_Marketing_and_Ad_Tech_with_Python](https://github.com/nikbearbrown/Computational_Marketing_and_Ad_Tech_with_Python) |
-| Healthcare Marketing (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/53-healthcare-marketing-ai-one.md) · [ai-driven-programmatic-hcp-marketing](https://github.com/nikbearbrown/ai-driven-programmatic-hcp-marketing) |
+| Healthcare Marketing (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/healthcare-marketing-ai-one) · [Blueprint](editorial-blueprints/53-healthcare-marketing-ai-one.md) · [ai-driven-programmatic-hcp-marketing](https://github.com/nikbearbrown/ai-driven-programmatic-hcp-marketing) |
 | Principles of Marketing (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/principles-of-marketing-ai-one) · [Blueprint](editorial-blueprints/17-principles-of-marketing-ai-one.md) · [mba-marketing](https://github.com/nikbearbrown/mba-marketing) |
-| Social Media Marketing (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/51-social-media-marketing-ai-one.md) · [social-media-marketing-plus-one](https://github.com/nikbearbrown/social-media-marketing-plus-one) |
-| Social Media Marketing Platforms (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/52-social-media-marketing-platforms-ai-one.md) · [social-media-marketing-platform-edition](https://github.com/nikbearbrown/social-media-marketing-platform-edition) |
+| Social Media Marketing (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/social-media-marketing-ai-one) · [Blueprint](editorial-blueprints/51-social-media-marketing-ai-one.md) · [social-media-marketing-plus-one](https://github.com/nikbearbrown/social-media-marketing-plus-one) |
+| Social Media Marketing Platforms (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/social-media-marketing-platforms-ai-one) · [Blueprint](editorial-blueprints/52-social-media-marketing-platforms-ai-one.md) · [social-media-marketing-platform-edition](https://github.com/nikbearbrown/social-media-marketing-platform-edition) |
 
 ### Mathematics
 
