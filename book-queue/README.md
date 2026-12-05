@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (40)
+- [Read the public drafts](#read-the-public-drafts) (41)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -55,6 +55,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Creative Direction (AI Plus One)](https://github.com/nikbearbrown/creative-direction-ai-one) | [Write the brief that can say no](https://github.com/nikbearbrown/creative-direction-ai-one/blob/main/chapters/01-write-the-brief.md) | Choose among equal-fidelity visual concepts; revise or hold when production constraints change. |
 | [Data Science Engineering (AI Plus One)](https://github.com/nikbearbrown/data-science-engineering-ai-one) | [Specify the decision](https://github.com/nikbearbrown/data-science-engineering-ai-one/blob/main/chapters/01-specify-the-decision.md) | Rebuild a held-out evaluation and decide whether the evidence supports deploying a model. |
 | [Research Methods in AI (AI Plus One)](https://github.com/nikbearbrown/research-methods-in-ai-one) | [Make a claim that can fail](https://github.com/nikbearbrown/research-methods-in-ai-one/blob/main/chapters/01-make-a-claim-that-can-fail.md) | Prespecify and reproduce a paired AI study, then use case evidence to challenge its explanation. |
+| [Learning Experience Design (AI Plus One)](https://github.com/nikbearbrown/learning-experience-design-ai-one) | [Find the barrier before designing the lesson](https://github.com/nikbearbrown/learning-experience-design-ai-one/blob/main/chapters/01-find-the-barrier.md) | Prototype equivalent response routes and distinguish supported work from unaided learning. |
 
 ## Popular books
 
@@ -234,7 +235,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | AI for Students (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/ai-for-students-ai-one) · [Blueprint](editorial-blueprints/28-ai-for-students-ai-one.md) · [ai-for-students-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-students-a-practitioners-guide) |
 | AI for Teachers (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/ai-for-teachers-ai-one) · [Blueprint](editorial-blueprints/27-ai-for-teachers-ai-one.md) · [ai-for-teachers-a-practitioners-guide](https://github.com/nikbearbrown/ai-for-teachers-a-practitioners-guide) |
 | Gemini Notebook for Education (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one) · [Blueprint](editorial-blueprints/31-notebooklm-for-education-ai-one.md) · [Revised opening and plan](gemini-notebook-for-education.md) · [notebook-lm-for-education-a-practitioners-guide](https://github.com/nikbearbrown/notebook-lm-for-education-a-practitioners-guide) |
-| Learning Experience Design (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/76-learning-experience-design-ai-one.md) · [learning-experience-design-lxd](https://github.com/nikbearbrown/learning-experience-design-lxd) · [ai-for-learning-experience-design](https://github.com/nikbearbrown/ai-for-learning-experience-design) |
+| Learning Experience Design (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/learning-experience-design-ai-one) · [Blueprint](editorial-blueprints/76-learning-experience-design-ai-one.md) · [learning-experience-design-lxd](https://github.com/nikbearbrown/learning-experience-design-lxd) · [ai-for-learning-experience-design](https://github.com/nikbearbrown/ai-for-learning-experience-design) |
 | NotebookLM (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/notebooklm-ai-one) · [Blueprint](editorial-blueprints/30-notebooklm-ai-one.md) · [notebooklm-a-practitioners-guide](https://github.com/nikbearbrown/notebooklm-a-practitioners-guide) |
 
 ### Engineering, networks, and security
