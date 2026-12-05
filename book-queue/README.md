@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (34)
+- [Read the public drafts](#read-the-public-drafts) (37)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -49,6 +49,9 @@ Start with a chapter or open the book for its full contents. These are working d
 | [AI for Students (AI Plus One)](https://github.com/nikbearbrown/ai-for-students-ai-one) | [Translate the assignment into a plan](https://github.com/nikbearbrown/ai-for-students-ai-one/blob/main/chapters/01-translate-the-assignment-into-a-plan.md) | Build an evidence dossier that separates first attempts, source checking and revision. |
 | [NotebookLM (AI Plus One)](https://github.com/nikbearbrown/notebooklm-ai-one) | [Choose and document the collection](https://github.com/nikbearbrown/notebooklm-ai-one/blob/main/chapters/01-choose-and-document-the-collection.md) | Build a bounded source notebook and audit what its references actually establish. |
 | [Gemini Notebook for Education (AI Plus One)](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one) | [Average and outlier](https://github.com/nikbearbrown/gemini-notebook-for-education-ai-one/blob/main/chapters/01-average-and-outlier.md) | Test classroom notebook access and evidence on a fictional service-desk case. |
+| [Business Ethics (AI Plus One)](https://github.com/nikbearbrown/business-ethics-ai-one) | [Facts, values and the decision](https://github.com/nikbearbrown/business-ethics-ai-one/blob/main/chapters/01-facts-values-and-decisions.md) | Defend a board decision and test whether its appeal process works for everyone. |
+| [Business Case Analysis (AI Plus One)](https://github.com/nikbearbrown/business-case-analysis-ai-one) | [Read for the decision](https://github.com/nikbearbrown/business-case-analysis-ai-one/blob/main/chapters/01-read-for-the-decision.md) | Compare fictional business options and revise when late evidence changes the result. |
+| [Verified Finance with Agents (AI Plus One)](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one) | [Write the request before running the model](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one/blob/main/chapters/01-bound-the-request.md) | Audit a fictional cash packet and detect a duplicate that leaves closing balances unchanged. |
 
 ## Popular books
 
@@ -149,8 +152,8 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Title | Status | Blueprint and source material |
 | --- | --- | --- |
 | Business Analysis and Information Engineering (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/29-business-analysis-and-information-engineering/) |
-| Business Case Analysis (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/47-business-case-analysis-ai-one.md) · [mba-case-studies](https://github.com/nikbearbrown/mba-case-studies) |
-| Business Ethics (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/46-business-ethics-ai-one.md) · [mba-business-ethics](https://github.com/nikbearbrown/mba-business-ethics) |
+| Business Case Analysis (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/business-case-analysis-ai-one) · [Blueprint](editorial-blueprints/47-business-case-analysis-ai-one.md) · [mba-case-studies](https://github.com/nikbearbrown/mba-case-studies) |
+| Business Ethics (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/business-ethics-ai-one) · [Blueprint](editorial-blueprints/46-business-ethics-ai-one.md) · [mba-business-ethics](https://github.com/nikbearbrown/mba-business-ethics) |
 | Business Law (AI Plus One) | On hold | [Blueprint](editorial-blueprints/98-business-law-ai-one.md) · [mba-business-law](https://github.com/nikbearbrown/mba-business-law) |
 | Business Process Engineering (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/33-business-process-engineering/) |
 | Causal Modeling for Business Decisions (AI Plus One) | Ready to scope | [Blueprint](editorial-blueprints/25-living-models-ai-one.md) · [Living-Models](https://github.com/nikbearbrown/Living-Models) |
@@ -263,7 +266,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Principles of Accounting (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/principles-of-accounting-ai-one) · [Blueprint](editorial-blueprints/15-principles-of-accounting-ai-one.md) · [mba-accounting](https://github.com/nikbearbrown/mba-accounting) |
 | Principles of Finance (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/principles-of-finance-ai-one) · [Blueprint](editorial-blueprints/05-principles-of-finance-ai-one.md) · [mba-finance](https://github.com/nikbearbrown/mba-finance) |
 | Trading System Engineering (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/64-trading-system-engineering/) |
-| Verified Finance with Agents (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/48-verified-finance-with-agents-ai-one.md) · [mycroft](https://github.com/nikbearbrown/mycroft) |
+| Verified Finance with Agents (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one) · [Blueprint](editorial-blueprints/48-verified-finance-with-agents-ai-one.md) · [mycroft](https://github.com/nikbearbrown/mycroft) |
 
 ### Games, animation, film, and music
 
