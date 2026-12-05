@@ -2,7 +2,7 @@
 
 Browse by format. Within each format, titles are alphabetized by topic. Every entry has a Blueprint. Source links and planning status do not imply a promised release. Some sources require GitHub access. Local material is labeled.
 
-- [Read the public drafts](#read-the-public-drafts) (39)
+- [Read the public drafts](#read-the-public-drafts) (40)
 - [Popular books](#popular-books) (5)
 - [Courses and textbooks](#courses-and-textbooks) (178)
 - [Workshops](#workshops) (26)
@@ -54,6 +54,7 @@ Start with a chapter or open the book for its full contents. These are working d
 | [Verified Finance with Agents (AI Plus One)](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one) | [Write the request before running the model](https://github.com/nikbearbrown/verified-finance-with-agents-ai-one/blob/main/chapters/01-bound-the-request.md) | Audit a fictional cash packet and detect a duplicate that leaves closing balances unchanged. |
 | [Creative Direction (AI Plus One)](https://github.com/nikbearbrown/creative-direction-ai-one) | [Write the brief that can say no](https://github.com/nikbearbrown/creative-direction-ai-one/blob/main/chapters/01-write-the-brief.md) | Choose among equal-fidelity visual concepts; revise or hold when production constraints change. |
 | [Data Science Engineering (AI Plus One)](https://github.com/nikbearbrown/data-science-engineering-ai-one) | [Specify the decision](https://github.com/nikbearbrown/data-science-engineering-ai-one/blob/main/chapters/01-specify-the-decision.md) | Rebuild a held-out evaluation and decide whether the evidence supports deploying a model. |
+| [Research Methods in AI (AI Plus One)](https://github.com/nikbearbrown/research-methods-in-ai-one) | [Make a claim that can fail](https://github.com/nikbearbrown/research-methods-in-ai-one/blob/main/chapters/01-make-a-claim-that-can-fail.md) | Prespecify and reproduce a paired AI study, then use case evidence to challenge its explanation. |
 
 ## Popular books
 
@@ -211,7 +212,7 @@ Full courses with substantial learning material, including AI Plus One textbooks
 | Data Science Engineering with Python (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/59-data-science-engineering-with-python/) |
 | Database Design and Data Management (AI Plus One) | Blueprint; candidate for drafting | [Blueprint](syllabus-track/blueprints/25-database-design-and-data-management/) |
 | Introductory Statistics (AI Plus One) | Ready to scope | [Public compact rough draft](https://github.com/nikbearbrown/introductory-statistics-ai-one) · [Blueprint](editorial-blueprints/06-introductory-statistics-ai-one.md) · [math-statistics](https://github.com/nikbearbrown/math-statistics) |
-| Research Methods in AI (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/73-research-methods-in-ai-one.md) · [CSYE_INFO_7374_Research_Methods_in_AI](https://github.com/nikbearbrown/CSYE_INFO_7374_Research_Methods_in_AI) · [the-research-paper-recipe](https://github.com/nikbearbrown/the-research-paper-recipe) |
+| Research Methods in AI (AI Plus One) | Compare sources | [Public compact rough draft](https://github.com/nikbearbrown/research-methods-in-ai-one) · [Blueprint](editorial-blueprints/73-research-methods-in-ai-one.md) · [CSYE_INFO_7374_Research_Methods_in_AI](https://github.com/nikbearbrown/CSYE_INFO_7374_Research_Methods_in_AI) · [the-research-paper-recipe](https://github.com/nikbearbrown/the-research-paper-recipe) |
 | Research Methods in Design and Media (AI Plus One) | Blueprint; compare scope | [Blueprint](syllabus-track/blueprints/61-research-methods-in-design-and-media/) |
 | Statistics with AI (AI Plus One) | Compare sources | [Blueprint](editorial-blueprints/82-statistics-ai-one.md) · [math-statistics](https://github.com/nikbearbrown/math-statistics) |
 | Technical Communication for Engineers (AI Plus One) | Blueprint; on hold | [Blueprint](syllabus-track/blueprints/85-technical-communication-for-engineers/) |
