@@ -144,6 +144,9 @@ def blueprint_link(row, label="Blueprint"):
 
 
 def editorial_plan_path(key, row, legacy_name=False):
+    # The public repo was renamed; keep the existing blueprint path stable.
+    if key == "31":
+        return EDITORIAL_BLUEPRINTS / "31-notebooklm-for-education-ai-one.md"
     slug = row.get("Public target repo slug") or row.get("Legacy source-family key")
     if not slug and key == "139":
         slug = "computational-skepticism"
